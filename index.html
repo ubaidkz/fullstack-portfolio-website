@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubaid Zameer | Full Stack Web Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-text">Ubaid Zameer</div>
+            <div class="spinner"></div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Ubaid<span>KZ</span></a>
+            
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <button class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1 class="greeting">Hello, I'm</h1>
+            <h2 class="name">Ubaid Zameer</h2>
+            <div class="typing-container">
+                <span class="title">Full Stack Web Developer</span>
+                <span class="cursor">|</span>
+            </div>
+            <p class="tagline">I build modern, scalable, and high-performance web applications</p>
+            
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View My Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+            
+            <a href="#about" class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I'm a passionate Full Stack Web Developer currently pursuing my <strong>BS in Software Engineering</strong> from <strong>Karachi Institute of Economics and Technology (KIET)</strong>.</p>
+                    
+                    <p>With a strong foundation from <strong>Bahria Foundation College</strong> and <strong>FG Degree College, Hyderabad</strong>, I discovered my love for creating digital experiences that solve real-world problems.</p>
+                    
+                    <p>I specialize in building end-to-end web applications using modern technologies. My focus is on writing clean, efficient code and creating intuitive user interfaces with exceptional user experience.</p>
+                    
+                    <div class="education">
+                        <h3>Education</h3>
+                        <div class="edu-item">
+                            <strong>BS Software Engineering</strong><br>
+                            Karachi Institute of Economics and Technology (KIET)
+                        </div>
+                        <div class="edu-item">
+                            <strong>Intermediate</strong><br>
+                            FG Degree College, Hyderabad
+                        </div>
+                        <div class="edu-item">
+                            <strong>Matriculation</strong><br>
+                            Bahria Foundation College, Hyderabad
+                        </div>
+                    </div>
+                    
+                    <p>When I'm not coding, I enjoy exploring new technologies, contributing to open source, and continuously improving my craft.</p>
+                </div>
+                
+                <div class="about-image">
+                    <img src="./img/hd_restoration_result_image.png" alt="Ubaid Zameer - Full Stack Developer">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Skills</h2>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-card"><i class="fa-brands fa-html5" style="color: rgb(175, 58, 0);"></i><span>HTML5</span></div>
+                <div class="skill-card"><i class="fa-brands fa-css3-alt" style="color: rgb(0, 96, 171);"></i><span>CSS3</span></div>
+                <div class="skill-card"><i class="fa-brands fa-square-js" style="color: rgb(229, 179, 0);"></i><span>JavaScript</span></div>
+                <div class="skill-card"><i class="fa-brands fa-react" style="color: rgb(116, 192, 252);"></i><span>React</span></div>
+                <div class="skill-card"><i class="fa-brands fa-node-js" style="color: rgb(18, 179, 130);"></i><span>Node.js</span></div>
+                <div class="skill-card"><i class="fa-brands fa-bootstrap" style="color: rgb(0, 73, 130);"></i><span>Bootstrap</span></div>
+                <div class="skill-card"><i class="fa-brands fa-wordpress" style="color: rgb(0, 73, 130);"></i><span>WordPress</span></div>
+                <div class="skill-card"><i class="fa-solid fa-database" style="color: rgb(99, 230, 190);"></i><span>MongoDB</span></div>
+                <div class="skill-card"><i class="fa-brands fa-python" style="color: rgb(255, 212, 59);"></i><span>Python</span></div>
+                <div class="skill-card"><i class="fa-solid fa-fire" style="color: rgb(255, 212, 59);"></i><span>Django</span></div>
+                <div class="skill-card"><i class="fa-solid fa-code" style="color: rgb(116, 192, 252);"></i><span>MERN Stack</span></div>
+                <div class="skill-card"><i class="fa-solid fa-server" style="color: rgb(116, 192, 252);"></i><span>Express.js</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="E-Commerce Platform">
+                    </div>
+                    <div class="project-info">
+                        <h3>Modern E-Commerce Platform</h3>
+                        <p>Full-featured online store with payment integration, admin dashboard, and real-time inventory management built with MERN stack.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">Live Demo</a>
+                            <a href="#" class="btn btn-small github">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600" alt="Task Management App">
+                    </div>
+                    <div class="project-info">
+                        <h3>TaskFlow - Project Management</h3>
+                        <p>Collaborative task management application with drag & drop, real-time updates, and team collaboration features.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">Live Demo</a>
+                            <a href="#" class="btn btn-small github">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?w=600" alt="Blog Platform">
+                    </div>
+                    <div class="project-info">
+                        <h3>DevBlog - Blogging Platform</h3>
+                        <p>Modern blogging platform with rich text editor, SEO optimization, dark mode, and comment system.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">Live Demo</a>
+                            <a href="#" class="btn btn-small github">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Add 3 more similar cards for total 6 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://media.istockphoto.com/id/2191725702/photo/financial-data-interface-displaying-graphs-bar-charts-and-circular-diagrams-on-a-futuristic.webp?a=1&b=1&s=612x612&w=0&k=20&c=OToi9XyKgvz0kTlE69bOsOPA9QLYCnpm82v5Z7lj3IQ=" alt="Social Media Dashboard">
+                    </div>
+                    <div class="project-info">
+                        <h3>Social Analytics Dashboard</h3>
+                        <p>Real-time analytics dashboard for social media management with beautiful charts and data visualization.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">Live Demo</a>
+                            <a href="#" class="btn btn-small github">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="AI SaaS Tool">
+                    </div>
+                    <div class="project-info">
+                        <h3>ContentAI - AI Writing Tool</h3>
+                        <p>SaaS platform that uses AI to generate high-quality content for blogs and marketing materials.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">Live Demo</a>
+                            <a href="#" class="btn btn-small github">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600" alt="Fitness Tracker">
+                    </div>
+                    <div class="project-info">
+                        <h3>FitTrack - Fitness App</h3>
+                        <p>Complete fitness tracking application with workout planner, progress visualization, and goal setting.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">Live Demo</a>
+                            <a href="#" class="btn btn-small github">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <form id="contact-form">
+    <input type="text" id="name" name="from_name" placeholder="Your Name" required>
+    <input type="email" id="email" name="from_email" placeholder="Your Email" required>
+    <textarea id="message" name="message" placeholder="Your Message" rows="6" required></textarea>
+    <button type="submit" class="btn btn-primary">Send Message</button>
+</form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>ubaidzameer26@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Karachi, Pakistan</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com/ubaidkz" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/ubaid-zameer-1b8b46320/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/ubaidkhanzada20/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Ubaid Zameer. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="https://github.com/ubaidkz"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/ubaid-zameer-1b8b46320/"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script> 
+    <script src="script.js"></script>
+    
+
+
+</body>
+</html>
